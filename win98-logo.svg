@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="desktop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#008080"/>
+      <stop offset="1" stop-color="#006666"/>
+    </linearGradient>
+    <linearGradient id="windowGray" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c0c0c0"/>
+      <stop offset="1" stop-color="#a0a0a0"/>
+    </linearGradient>
+    <linearGradient id="titleBar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#000080"/>
+      <stop offset="1" stop-color="#1084d0"/>
+    </linearGradient>
+    <linearGradient id="flagRed" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff0000"/>
+      <stop offset="1" stop-color="#cc0000"/>
+    </linearGradient>
+    <linearGradient id="flagGreen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00cc00"/>
+      <stop offset="1" stop-color="#009900"/>
+    </linearGradient>
+    <linearGradient id="flagBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0099ff"/>
+      <stop offset="1" stop-color="#0066cc"/>
+    </linearGradient>
+    <linearGradient id="flagYellow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffcc00"/>
+      <stop offset="1" stop-color="#ff9900"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Desktop background (teal) -->
+  <rect width="1200" height="630" fill="url(#desktop)"/>
+
+  <!-- Desktop icons (top-left, stylized) -->
+  <g transform="translate(40, 30)" opacity="0.85">
+    <!-- My Computer icon -->
+    <rect x="0" y="0" width="36" height="32" fill="#c0c0c0" stroke="#000" stroke-width="1"/>
+    <rect x="3" y="3" width="30" height="22" fill="#000080" stroke="#000" stroke-width="0.5"/>
+    <rect x="8" y="26" width="20" height="4" fill="#c0c0c0" stroke="#000" stroke-width="0.5"/>
+    <text x="18" y="50" font-family="Tahoma,sans-serif" font-size="9" fill="#fff" text-anchor="middle">My Computer</text>
+  </g>
+
+  <g transform="translate(40, 100)" opacity="0.85">
+    <!-- Recycle Bin -->
+    <rect x="5" y="8" width="26" height="28" fill="#c0c0c0" stroke="#000" stroke-width="1"/>
+    <rect x="2" y="4" width="32" height="6" fill="#a0a0a0" stroke="#000" stroke-width="1"/>
+    <text x="18" y="50" font-family="Tahoma,sans-serif" font-size="9" fill="#fff" text-anchor="middle">Recycle Bin</text>
+  </g>
+
+  <!-- Stylized window (centered, larger) -->
+  <g transform="translate(290, 120)">
+    <!-- Window shadow -->
+    <rect x="4" y="4" width="620" height="380" fill="#000" opacity="0.3"/>
+    <!-- Window body -->
+    <rect x="0" y="0" width="620" height="380" fill="url(#windowGray)" stroke="#000" stroke-width="1.5"/>
+    <!-- Title bar -->
+    <rect x="0" y="0" width="620" height="32" fill="url(#titleBar)" stroke="#000" stroke-width="1.5"/>
+    <text x="12" y="21" font-family="Tahoma,sans-serif" font-size="14" font-weight="700" fill="#fff">My Computer</text>
+    <!-- Window control buttons (min, max, close) -->
+    <rect x="540" y="6" width="22" height="20" fill="#c0c0c0" stroke="#000" stroke-width="0.8"/>
+    <text x="551" y="20" font-family="Tahoma,sans-serif" font-size="14" fill="#000" text-anchor="middle">_</text>
+    <rect x="565" y="6" width="22" height="20" fill="#c0c0c0" stroke="#000" stroke-width="0.8"/>
+    <text x="576" y="20" font-family="Tahoma,sans-serif" font-size="12" fill="#000" text-anchor="middle">▢</text>
+    <rect x="590" y="6" width="22" height="20" fill="#c0c0c0" stroke="#000" stroke-width="0.8"/>
+    <text x="601" y="20" font-family="Tahoma,sans-serif" font-size="14" font-weight="700" fill="#000" text-anchor="middle">✕</text>
+    <!-- Menu bar -->
+    <text x="12" y="52" font-family="Tahoma,sans-serif" font-size="11" fill="#000">File  Edit  View  Help</text>
+    <line x1="0" y1="60" x2="620" y2="60" stroke="#fff" stroke-width="1"/>
+    <line x1="0" y1="61" x2="620" y2="61" stroke="#808080" stroke-width="1"/>
+    <!-- Window content area -->
+    <rect x="0" y="62" width="620" height="318" fill="#fff" stroke="#000" stroke-width="0.5"/>
+    <!-- Drive icons -->
+    <g transform="translate(30, 90)">
+      <rect x="0" y="0" width="40" height="28" fill="#c0c0c0" stroke="#000" stroke-width="0.8"/>
+      <rect x="4" y="4" width="32" height="20" fill="#000080"/>
+      <text x="20" y="50" font-family="Tahoma,sans-serif" font-size="10" fill="#000" text-anchor="middle">3½ Floppy (A:)</text>
+    </g>
+    <g transform="translate(30, 160)">
+      <rect x="0" y="0" width="40" height="28" fill="#c0c0c0" stroke="#000" stroke-width="0.8"/>
+      <rect x="4" y="4" width="32" height="20" fill="#000080"/>
+      <text x="20" y="50" font-family="Tahoma,sans-serif" font-size="10" fill="#000" text-anchor="middle">Local Disk (C:)</text>
+    </g>
+    <g transform="translate(30, 230)">
+      <rect x="0" y="0" width="40" height="28" fill="#c0c0c0" stroke="#000" stroke-width="0.8"/>
+      <rect x="4" y="4" width="32" height="20" fill="#000080"/>
+      <text x="20" y="50" font-family="Tahoma,sans-serif" font-size="10" fill="#000" text-anchor="middle">CD-ROM (D:)</text>
+    </g>
+    <!-- Right side decorative elements -->
+    <g transform="translate(360, 90)">
+      <rect x="0" y="0" width="220" height="140" fill="#e8e8e8" stroke="#808080" stroke-width="0.5"/>
+      <text x="110" y="70" font-family="Tahoma,sans-serif" font-size="11" fill="#666" text-anchor="middle">Select an item to view</text>
+      <text x="110" y="86" font-family="Tahoma,sans-serif" font-size="11" fill="#666" text-anchor="middle">its description.</text>
+    </g>
+    <!-- Status bar -->
+    <rect x="0" y="358" width="620" height="22" fill="#c0c0c0" stroke="#000" stroke-width="0.5"/>
+    <rect x="4" y="362" width="280" height="14" fill="#fff" stroke="#808080" stroke-width="0.5"/>
+    <text x="10" y="373" font-family="Tahoma,sans-serif" font-size="9" fill="#000">5 object(s)</text>
+    <rect x="292" y="362" width="324" height="14" fill="#fff" stroke="#808080" stroke-width="0.5"/>
+  </g>
+
+  <!-- Taskbar at bottom -->
+  <rect x="0" y="580" width="1200" height="50" fill="url(#windowGray)" stroke="#000" stroke-width="1"/>
+  <line x1="0" y1="580" x2="1200" y2="580" stroke="#fff" stroke-width="1"/>
+  <!-- Start button -->
+  <rect x="6" y="586" width="72" height="38" fill="#c0c0c0" stroke="#000" stroke-width="1"/>
+  <!-- Windows 98 flag logo -->
+  <g transform="translate(12, 594)">
+    <path d="M0,4 Q2,0 6,0 L12,1 L12,6 L0,7 Z" fill="url(#flagRed)"/>
+    <path d="M12,1 L18,0 Q22,0 24,3 L24,5 L12,6 Z" fill="url(#flagGreen)"/>
+    <path d="M0,8 L12,7 L12,12 L24,11 L24,13 Q22,16 18,16 L6,15 Q2,16 0,12 Z" fill="url(#flagBlue)" transform="scale(1,1) translate(0,8)"/>
+    <path d="M0,8 L12,7 L12,12 L0,13 Z" fill="url(#flagBlue)"/>
+    <path d="M12,12 L24,11 L24,13 Q22,16 18,16 L12,16 Z" fill="url(#flagYellow)"/>
+  </g>
+  <text x="48" y="610" font-family="Tahoma,sans-serif" font-size="15" font-weight="700" fill="#000">Start</text>
+  <!-- Taskbar divider -->
+  <line x1="84" y1="588" x2="84" y2="622" stroke="#808080" stroke-width="1"/>
+  <line x1="85" y1="588" x2="85" y2="622" stroke="#fff" stroke-width="1"/>
+  <!-- Taskbar buttons -->
+  <rect x="92" y="588" width="120" height="36" fill="#c0c0c0" stroke="#000" stroke-width="1"/>
+  <rect x="94" y="590" width="116" height="32" fill="#c0c0c0" stroke="#808080" stroke-width="0.5"/>
+  <text x="152" y="610" font-family="Tahoma,sans-serif" font-size="11" fill="#000" text-anchor="middle">My Computer</text>
+  <!-- System tray -->
+  <line x1="1100" y1="588" x2="1100" y2="622" stroke="#808080" stroke-width="1"/>
+  <line x1="1101" y1="588" x2="1101" y2="622" stroke="#fff" stroke-width="1"/>
+  <rect x="1106" y="590" width="88" height="32" fill="#c0c0c0"/>
+  <text x="1150" y="610" font-family="Tahoma,sans-serif" font-size="10" fill="#000" text-anchor="middle">12:00 PM</text>
+
+  <!-- Project title text (overlaid on desktop, top-right) -->
+  <text x="1160" y="48" font-family="Tahoma,sans-serif" font-size="22" font-weight="700" fill="#fff" text-anchor="end">Windows 98</text>
+  <text x="1160" y="74" font-family="Tahoma,sans-serif" font-size="13" fill="#fff" text-anchor="end" opacity="0.8">Web Recreation</text>
+</svg>
